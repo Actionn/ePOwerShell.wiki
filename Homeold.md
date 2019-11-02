@@ -1,1 +1,0 @@
-See the API Help page for McAfee API resource information

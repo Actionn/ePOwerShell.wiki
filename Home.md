@@ -1,1 +1,1 @@
-Welcome to the ePOwerShell wiki!
+See the API Help page for McAfee API resource information
